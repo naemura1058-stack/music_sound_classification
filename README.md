@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 11種類の楽器音分類モデル
 
 # 概要
@@ -31,7 +30,3 @@ bash shells/train.sh
 ```
 bash shells/inference.sh
 ```
-
-=======
-# music_sound_classification
->>>>>>> df31b7a9005c4a6d0e985084bc37f95cf5a20f71
